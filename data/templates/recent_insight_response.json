@@ -1,0 +1,46 @@
+{
+  "poi_id": "B001",
+  "poi_name": "青岩古镇",
+  "window_days": 10,
+  "window_start": "2026-06-04T00:00:00+08:00",
+  "window_end": "2026-06-13T23:59:59+08:00",
+  "updated_at": "2026-06-13T12:00:00+08:00",
+  "status": "completed",
+  "sample_count": 52,
+  "platforms": {
+    "ctrip": {
+      "sample_count": 18,
+      "status": "ok"
+    },
+    "xiaohongshu": {
+      "sample_count": 21,
+      "status": "ok"
+    },
+    "douyin": {
+      "sample_count": 13,
+      "status": "ok"
+    }
+  },
+  "topics": [
+    {
+      "topic_id": "crowd_queue",
+      "name": "拥挤排队",
+      "mention_count": 17,
+      "share": 0.3269,
+      "sentiment": -0.61,
+      "trend": "rising",
+      "confidence": 0.84
+    },
+    {
+      "topic_id": "photography",
+      "name": "摄影机位",
+      "mention_count": 12,
+      "share": 0.2308,
+      "sentiment": 0.72,
+      "trend": "stable",
+      "confidence": 0.8
+    }
+  ],
+  "alerts": [],
+  "disclaimer": "主题占比基于近10天已采集公开内容，不代表全体游客。"
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0KGR5KLCF",
+  "name": "贵州民族大学北校区博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0KGR5KLCF",
+    "name": "贵州民族大学北校区博物馆",
+    "district": "花溪区",
+    "address": "花燕路与陶朱路交叉口西北160米",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "贵州民族大学北校区博物馆",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": "贵州民族大学",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'北校区'，疑似校园内部博物馆，不符合独立目的地标准",
+      "携程未找到，但证据不足"
+    ],
+    "confidence": 0.3,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 307,
+    "total_tokens": 849,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 142
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  }
+}

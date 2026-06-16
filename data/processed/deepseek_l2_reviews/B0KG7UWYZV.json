@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0KG7UWYZV",
+  "name": "溯美术馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0KG7UWYZV",
+    "name": "溯美术馆",
+    "district": "花溪区",
+    "address": "清华路19号二楼",
+    "amap_category": "科教文化服务;美术馆;美术馆",
+    "candidate_tier": "C",
+    "candidate_score": "44",
+    "candidate_reasons": "art_museum_category|art_museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "溯美术馆",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "美术馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含'美术馆'，符合艺术类目的地特征",
+      "携程未找到，评论数为0，缺乏验证信息",
+      "地址为二楼店面，可能规模较小或未正式运营"
+    ],
+    "confidence": 0.2,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 269,
+    "total_tokens": 803,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 105
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  }
+}

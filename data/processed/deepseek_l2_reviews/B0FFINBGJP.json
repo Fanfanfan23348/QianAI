@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFINBGJP",
+  "name": "合力游乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFINBGJP",
+    "name": "合力游乐园",
+    "district": "白云区",
+    "address": "龚家寨合力超市(龚家寨店)",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "C",
+    "candidate_score": "42",
+    "candidate_reasons": "amusement_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "合力游乐园",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": "合力超市(龚家寨店)",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称与超市关联，疑为商场内附属设施，证据不足无法确认独立运营及开放状态"
+    ],
+    "confidence": 0.3,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 482,
+    "total_tokens": 1020,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 327
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+  }
+}

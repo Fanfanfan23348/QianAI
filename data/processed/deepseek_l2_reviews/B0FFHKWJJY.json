@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFHKWJJY",
+  "name": "生态温泉游泳度假村",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFHKWJJY",
+    "name": "生态温泉游泳度假村",
+    "district": "观山湖区",
+    "address": "金华镇翁贡村130县道",
+    "amap_category": "体育休闲服务;度假疗养场所;度假村",
+    "candidate_tier": "C",
+    "candidate_score": "36",
+    "candidate_reasons": "resort_category|hot_spring_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "生态温泉游泳度假村",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "度假村",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别明确为度假村，适合作为独立目的地",
+      "携程未找到记录，但不影响判定"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 379,
+    "total_tokens": 922,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 222
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  }
+}

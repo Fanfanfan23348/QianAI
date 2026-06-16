@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0MG6NGU18",
+  "name": "红枫湖风景区-侗寨",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0MG6NGU18",
+    "name": "红枫湖风景区-侗寨",
+    "district": "清镇市",
+    "address": "湖滨路旁红枫湖(东北角)",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "tourist_attraction_category|scenic_area_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "红枫湖风景区-侗寨",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "风景名胜;风景名胜相关;旅游景点",
+    "possible_parent_poi": "红枫湖风景区",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含有父子结构",
+      "属于红枫湖风景区内部景点",
+      "携程未找到不能作为否定依据"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 299,
+    "total_tokens": 852,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 132
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  }
+}

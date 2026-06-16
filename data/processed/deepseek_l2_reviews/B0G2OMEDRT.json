@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0G2OMEDRT",
+  "name": "团圆山森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0G2OMEDRT",
+    "name": "团圆山森林公园",
+    "district": "息烽县",
+    "address": "温泉省级森林公园",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "36",
+    "candidate_reasons": "tourist_attraction_category|forest_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "团圆山森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "森林公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为森林公园，高德分类为旅游景点",
+      "携程未找到为中性证据，不影响独立性判断"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 545,
+    "total_tokens": 1085,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 395
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  }
+}

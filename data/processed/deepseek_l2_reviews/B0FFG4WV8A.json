@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFG4WV8A",
+  "name": "卧龙山市政森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFG4WV8A",
+    "name": "卧龙山市政森林公园",
+    "district": "花溪区",
+    "address": "兴隆城市花园内",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "43",
+    "candidate_reasons": "park_category|forest_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "卧龙山市政森林公园",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": null,
+    "possible_parent_poi": "兴隆城市花园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "位于兴隆城市花园内，可能为小区配套公园，携程未找到评论，无法确认是否为独立旅游目的地"
+    ],
+    "confidence": 0.3,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 374,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 218
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  }
+}

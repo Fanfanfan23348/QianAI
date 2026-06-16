@@ -1,0 +1,19 @@
+{
+  "name": "qian_ai",
+  "version": "1.0.0",
+  "description": "> 基于自研旅行人格、城市目的地知识库、实时天气与游客印象的贵阳智能旅行规划系统。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "xhs:collect": "node scripts/collect_xiaohongshu_browser.mjs",
+    "insights:update": "python scripts/update_recent_insights_daily.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

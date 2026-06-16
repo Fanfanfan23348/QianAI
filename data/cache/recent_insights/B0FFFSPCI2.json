@@ -1,0 +1,32 @@
+{
+  "expires_at": "2026-06-14T18:09:16.513375+00:00",
+  "result": {
+    "available": true,
+    "fresh": false,
+    "window_days": 10,
+    "review_count": 0,
+    "latest_review_at": "",
+    "summary": "基于贵阳阿哈湖国家湿地公园的类型、位置和游览属性生成基础画像，用于评论样本不足时提供可执行建议。",
+    "topics": [
+      {
+        "name": "景色与环境",
+        "count": 1
+      },
+      {
+        "name": "拍照与机位",
+        "count": 1
+      },
+      {
+        "name": "休闲与舒适",
+        "count": 1
+      }
+    ],
+    "advice": "建议沿主要景观动线游览，并为观景和休息留出时间。 可优先寻找开阔视角，避开正午强光和人流高峰。",
+    "platforms": {
+      "ctrip": "no_recent_content",
+      "xiaohongshu": "adapter_not_connected"
+    },
+    "source_type": "destination_profile",
+    "source_label": "目的地画像"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0LG0S05NY",
+  "name": "中共贵州省工委旧址-纪念馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0LG0S05NY",
+    "name": "中共贵州省工委旧址-纪念馆",
+    "district": "云岩区",
+    "address": "文笔街11号中共贵州省工委旧址",
+    "amap_category": "风景名胜;风景名胜;纪念馆",
+    "candidate_tier": "C",
+    "candidate_score": "36",
+    "candidate_reasons": "memorial_category|memorial_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "中共贵州省工委旧址纪念馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "纪念馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为纪念馆，属于独立红色旅游景点",
+      "类别为纪念馆，符合旅游目的地特征"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 473,
+    "total_tokens": 1018,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 320
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  }
+}

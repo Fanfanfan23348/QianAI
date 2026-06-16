@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B035300443",
+  "name": "红枫湖",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035300443",
+    "name": "红枫湖",
+    "district": "清镇市",
+    "address": "湖滨路旁",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "A",
+    "candidate_score": "62",
+    "candidate_reasons": "scenic_category|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "187",
+    "ctrip_average_rating": "3.79",
+    "ctrip_latest_review_at": "2025-12-04T06:03:05+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "红枫湖",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "携程通过，评论数187，评分3.79，近期有评论"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 218,
+    "total_tokens": 763,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 75
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  }
+}

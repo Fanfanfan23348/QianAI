@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFFR8UTD",
+  "name": "贵州天海美术馆景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFFR8UTD",
+    "name": "贵州天海美术馆景区",
+    "district": "乌当区",
+    "address": "高新路阳晨总部基地A区19栋天海美术馆",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "C",
+    "candidate_score": "34",
+    "candidate_reasons": "scenic_area_name|art_museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州天海美术馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'景区'但实为美术馆，属独立文化旅游目的地",
+      "携程未找到不影响其作为目的地属性"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 367,
+    "total_tokens": 912,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 215
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  }
+}

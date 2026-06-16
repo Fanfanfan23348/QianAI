@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0L1GDAYXY",
+  "name": "声音博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0L1GDAYXY",
+    "name": "声音博物馆",
+    "district": "观山湖区",
+    "address": "金阳南路52-附2号",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "声音博物馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'博物馆'，高德类别为博物馆，通常为独立景点",
+      "携程未找到（中性证据）"
+    ],
+    "confidence": 0.5,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 569,
+    "total_tokens": 1102,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 413
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 149
+  }
+}

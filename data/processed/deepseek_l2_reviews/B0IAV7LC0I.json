@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0IAV7LC0I",
+  "name": "香火岩风景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0IAV7LC0I",
+    "name": "香火岩风景区",
+    "district": "开阳县",
+    "address": "禾丰乡X129",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "B",
+    "candidate_score": "48",
+    "candidate_reasons": "tourist_attraction_category|scenic_area_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "香火岩风景区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别明确为独立风景区"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 319,
+    "total_tokens": 859,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 184
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFFEFLJ5",
+  "name": "贵州省博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFFEFLJ5",
+    "name": "贵州省博物馆",
+    "district": "观山湖区",
+    "address": "林城东路107号",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_mapping_requires_review",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "needs_review",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州省博物馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "省级博物馆，独立目的地"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 246,
+    "total_tokens": 776,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 116
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFH9LQLI",
+  "name": "桃源河度假区水上乐园(暂停营业)",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFH9LQLI",
+    "name": "桃源河度假区水上乐园(暂停营业)",
+    "district": "修文县",
+    "address": "六屯镇O七八县道附近桃源河景区内(东北角)",
+    "amap_category": "体育休闲服务;休闲场所;水上活动中心",
+    "candidate_tier": "C",
+    "candidate_score": "39",
+    "candidate_reasons": "water_activity_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "桃源河度假区水上乐园",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": null,
+    "possible_parent_poi": "桃源河景区",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称带括号注明暂停营业，且位于桃源河景区内，属于景区内部水上乐园设施"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 270,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 117
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+  }
+}

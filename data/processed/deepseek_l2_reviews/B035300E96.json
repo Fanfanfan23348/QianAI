@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B035300E96",
+  "name": "长坡岭国家森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035300E96",
+    "name": "长坡岭国家森林公园",
+    "district": "白云区",
+    "address": "艳山红镇",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "B",
+    "candidate_score": "85",
+    "candidate_reasons": "national_scenic_category|national_name|forest_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "长坡岭国家森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "森林公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "国家森林公园名称",
+      "携程未找到是中性证据"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 275,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 135
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  }
+}

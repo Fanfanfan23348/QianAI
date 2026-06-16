@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0L1RYALVX",
+  "name": "乐儿堡(青岩古镇店)",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0L1RYALVX",
+    "name": "乐儿堡(青岩古镇店)",
+    "district": "花溪区",
+    "address": "青岩镇青岩古镇",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "B",
+    "candidate_score": "46",
+    "candidate_reasons": "amusement_category|ancient_town_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "乐儿堡(青岩古镇店)",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": "青岩古镇",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "位于青岩古镇内，名称带古镇店，属于古镇内部游乐设施"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 316,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 163
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B035302O4C",
+  "name": "鹿冲关森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035302O4C",
+    "name": "鹿冲关森林公园",
+    "district": "云岩区",
+    "address": "盐沙大道附近",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "C",
+    "candidate_score": "40",
+    "candidate_reasons": "scenic_category|forest_park_name|park_name|ctrip_mapping_requires_review",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "needs_review",
+    "ctrip_review_count": "1052",
+    "ctrip_average_rating": "4.47",
+    "ctrip_latest_review_at": "2026-06-01T08:42:04+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "鹿冲关森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为森林公园，属于独立旅游目的地",
+      "携程1052条评论，评分4.47，表明是成熟目的地"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 226,
+    "total_tokens": 785,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 175
+  }
+}

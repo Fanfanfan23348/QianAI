@@ -1,0 +1,21 @@
+{
+  "plan_id": "PLAN_DEMO_001",
+  "window_days": 10,
+  "pois": [
+    {
+      "poi_id": "B001",
+      "poi_name": "甲秀楼",
+      "status": "queued"
+    },
+    {
+      "poi_id": "B002",
+      "poi_name": "青岩古镇",
+      "status": "queued"
+    },
+    {
+      "poi_id": "B003",
+      "poi_name": "黔灵山公园",
+      "status": "queued"
+    }
+  ]
+}

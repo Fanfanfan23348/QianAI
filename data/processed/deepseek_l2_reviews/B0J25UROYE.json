@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0J25UROYE",
+  "name": "青岩古镇玩法引力场(暂停营业)",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0J25UROYE",
+    "name": "青岩古镇玩法引力场(暂停营业)",
+    "district": "花溪区",
+    "address": "青岩古镇文魁路",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "B",
+    "candidate_score": "46",
+    "candidate_reasons": "amusement_category|ancient_town_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "青岩古镇玩法引力场",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": "青岩古镇",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含青岩古镇，位于古镇内部，可能为子景点",
+      "高德分类为游乐场，但暂停营业，独立性存疑"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 491,
+    "total_tokens": 1035,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 326
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

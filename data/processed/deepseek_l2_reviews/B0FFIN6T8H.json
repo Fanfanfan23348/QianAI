@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0FFIN6T8H",
+  "name": "南江大峡谷漂流",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFIN6T8H",
+    "name": "南江大峡谷漂流",
+    "district": "开阳县",
+    "address": "南江乡南江街道龙广村南江大峡谷景区内(西侧)",
+    "amap_category": "体育休闲服务;休闲场所;休闲场所",
+    "candidate_tier": "A",
+    "candidate_score": "66",
+    "candidate_reasons": "canyon_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "104",
+    "ctrip_average_rating": "4.29",
+    "ctrip_latest_review_at": "2026-04-05T03:23:50+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "南江大峡谷漂流",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "漂流",
+    "possible_parent_poi": "南江大峡谷",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为漂流项目，位于南江大峡谷景区内，属于景区内独立活动点",
+      "携程有104条评论，评分4.29，且最新评论为2026年，说明是成熟旅游项目",
+      "高德分类为休闲场所，与漂流活动相符"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 351,
+    "total_tokens": 916,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 151
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 181
+  }
+}

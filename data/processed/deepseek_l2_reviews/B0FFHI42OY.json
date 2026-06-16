@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFHI42OY",
+  "name": "贵阳苗疆故事民族服饰博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFHI42OY",
+    "name": "贵阳苗疆故事民族服饰博物馆",
+    "district": "白云区",
+    "address": "艳山红社区服务中心金园路3号",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵阳苗疆故事民族服饰博物馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "高德地图类别为博物馆，名称明确为博物馆，适合作为独立目的地"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 483,
+    "total_tokens": 1021,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 333
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+  }
+}

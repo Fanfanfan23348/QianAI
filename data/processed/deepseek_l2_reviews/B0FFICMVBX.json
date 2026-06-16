@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFICMVBX",
+  "name": "贵州美术馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFICMVBX",
+    "name": "贵州美术馆",
+    "district": "云岩区",
+    "address": "北京路168号(北京路地铁站B口步行250米)",
+    "amap_category": "科教文化服务;美术馆;美术馆",
+    "candidate_tier": "C",
+    "candidate_score": "44",
+    "candidate_reasons": "art_museum_category|art_museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州美术馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "美术馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别明确，属于独立的美术馆，适合作为旅游目的地"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 343,
+    "total_tokens": 885,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 203
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  }
+}

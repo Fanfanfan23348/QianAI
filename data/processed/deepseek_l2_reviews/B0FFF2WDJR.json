@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFF2WDJR",
+  "name": "英姿游乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFF2WDJR",
+    "name": "英姿游乐园",
+    "district": "花溪区",
+    "address": "花溪大道南段3108号花溪公园内(东北角)",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "C",
+    "candidate_score": "42",
+    "candidate_reasons": "amusement_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "英姿游乐园",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": "花溪公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "地址显示在花溪公园内，属于公园内的游乐场，非独立目的地"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 256,
+    "total_tokens": 801,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 106
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  }
+}

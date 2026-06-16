@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B035300A2B",
+  "name": "天河潭旅游度假区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035300A2B",
+    "name": "天河潭旅游度假区",
+    "district": "花溪区",
+    "address": "石板镇",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "A",
+    "candidate_score": "115",
+    "candidate_reasons": "national_scenic_category|tourism_resort_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "1020",
+    "ctrip_average_rating": "4.19",
+    "ctrip_latest_review_at": "2026-06-13T11:29:47+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "天河潭旅游度假区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜;国家级景点",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含旅游度假区，类别为国家级景点",
+      "携程有1020条评论，评分4.19，L2候选"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 226,
+    "total_tokens": 781,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 61
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 555
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "expires_at": "2026-06-14T18:56:12.411779+00:00",
+  "result": {
+    "available": true,
+    "fresh": true,
+    "window_days": 10,
+    "review_count": 2,
+    "latest_review_at": "2026-06-06",
+    "summary": "近10天有 2 条新鲜分享，大家主要聊到以下内容。",
+    "topics": [
+      {
+        "name": "景色与拍照",
+        "count": 1
+      },
+      {
+        "name": "人流与排队",
+        "count": 1
+      },
+      {
+        "name": "体力与步行",
+        "count": 1
+      }
+    ],
+    "advice": "建议上午较早到达并避开周末高峰；穿防滑鞋并预留休息时间；预留拍照时间并关注光线",
+    "platforms": {
+      "ctrip": "ok",
+      "xiaohongshu": "adapter_not_connected"
+    },
+    "source_type": "recent_reviews",
+    "source_label": "近10天游客印象"
+  }
+}

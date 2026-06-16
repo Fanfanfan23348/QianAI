@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFL4DKGC",
+  "name": "恐龙小镇·欢乐王国",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFL4DKGC",
+    "name": "恐龙小镇·欢乐王国",
+    "district": "清镇市",
+    "address": "站街镇三河村云站路46号",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "A",
+    "candidate_score": "62",
+    "candidate_reasons": "scenic_category|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "63",
+    "ctrip_average_rating": "4.76",
+    "ctrip_latest_review_at": "2026-05-30T06:04:58+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "恐龙小镇·欢乐王国",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "主题乐园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "高德地图分类为风景名胜",
+      "携程有63条评论，平均评分4.76，最新评论日期2026-05-30"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 329,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 164
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  }
+}

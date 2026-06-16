@@ -1,0 +1,28 @@
+{
+  "expires_at": "2026-06-14T18:33:37.611543+00:00",
+  "result": {
+    "available": true,
+    "fresh": false,
+    "window_days": 10,
+    "review_count": 0,
+    "latest_review_at": "",
+    "summary": "仡佬族酒文化博物馆更适合围绕这些体验展开游览。",
+    "topics": [
+      {
+        "name": "文化与历史",
+        "count": 1
+      },
+      {
+        "name": "亲子体验",
+        "count": 1
+      }
+    ],
+    "advice": "适合先看核心展陈、建筑或故事线，再自由停留。 优先选择互动区域，并提前确认洗手间和休息点。",
+    "platforms": {
+      "ctrip": "no_recent_content",
+      "xiaohongshu": "adapter_not_connected"
+    },
+    "source_type": "destination_profile",
+    "source_label": "目的地画像"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B03530P79R",
+  "name": "绿之春科普生态植物园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530P79R",
+    "name": "绿之春科普生态植物园",
+    "district": "修文县",
+    "address": "长生路与恒河路交叉口往东北750米",
+    "amap_category": "风景名胜;公园广场;植物园",
+    "candidate_tier": "B",
+    "candidate_score": "52",
+    "candidate_reasons": "botanical_garden_category|botanical_garden_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "绿之春科普生态植物园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "植物园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为植物园",
+      "高德分类为植物园"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 274,
+    "total_tokens": 822,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 130
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B035301FVE",
+  "name": "南江大峡谷景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035301FVE",
+    "name": "南江大峡谷景区",
+    "district": "开阳县",
+    "address": "南江街道龙广村",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "B",
+    "candidate_score": "81",
+    "candidate_reasons": "national_scenic_category|scenic_area_name|canyon_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "南江大峡谷景区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为景区，属于国家级景点，适合作为独立目的地"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 499,
+    "total_tokens": 1038,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 357
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  }
+}

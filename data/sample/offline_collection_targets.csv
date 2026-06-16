@@ -1,0 +1,3 @@
+map_poi_id,name,district,address,longitude,latitude,platforms,max_items_per_platform,status
+B035301NFU,甲秀楼,南明区,翠微巷8号,106.719721,26.571358,"ctrip,xiaohongshu",30,pending
+B035300ESE,青岩古镇,花溪区,青岩镇,106.686834,26.331095,"ctrip,xiaohongshu",30,pending

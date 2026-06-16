@@ -1,0 +1,54 @@
+{
+  "map_poi_id": "B035301FVX",
+  "name": "贵州森林野生动物园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035301FVX",
+    "name": "贵州森林野生动物园",
+    "district": "修文县",
+    "address": "156县道",
+    "amap_category": "风景名胜;公园广场;动物园",
+    "candidate_tier": "A",
+    "candidate_score": "104",
+    "candidate_reasons": "zoo_category|zoo_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "458",
+    "ctrip_average_rating": "4.1",
+    "ctrip_latest_review_at": "2026-06-02T10:01:13+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州森林野生动物园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "动物园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为动物园",
+      "类别为风景名胜中的动物园",
+      "携程有458条评论且评分4.1",
+      "最新评论为2026年6月，持续运营中"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 282,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 116
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  }
+}

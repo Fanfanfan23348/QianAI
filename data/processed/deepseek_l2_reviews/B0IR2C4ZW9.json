@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0IR2C4ZW9",
+  "name": "容达游乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0IR2C4ZW9",
+    "name": "容达游乐园",
+    "district": "花溪区",
+    "address": "贵筑街道甲秀南路886号思源溪谷2幢1层35",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "C",
+    "candidate_score": "42",
+    "candidate_reasons": "amusement_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "容达游乐园",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为游乐园，但地址位于商铺内，携程未找到，难以确认是否为独立旅游目的地"
+    ],
+    "confidence": 0.5,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 578,
+    "total_tokens": 1127,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 427
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  }
+}

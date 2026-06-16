@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B03530PZXN",
+  "name": "天河潭风景区-梦草园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530PZXN",
+    "name": "天河潭风景区-梦草园",
+    "district": "花溪区",
+    "address": "石板镇附近天河潭风景区",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "tourist_attraction_category|scenic_area_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "天河潭风景区-梦草园",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "旅游景点",
+    "possible_parent_poi": "天河潭风景区",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称带父子结构，疑似天河潭内部景点",
+      "携程未找到，但缺乏更详细证据"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 406,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 248
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  }
+}

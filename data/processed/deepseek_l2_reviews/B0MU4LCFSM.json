@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0MU4LCFSM",
+  "name": "贵州森林野生动物园·空中漂流·玻璃水滑道",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0MU4LCFSM",
+    "name": "贵州森林野生动物园·空中漂流·玻璃水滑道",
+    "district": "修文县",
+    "address": "华飞铝业南侧290米",
+    "amap_category": "风景名胜;公园广场;公园内部设施",
+    "candidate_tier": "C",
+    "candidate_score": "33",
+    "candidate_reasons": "park_category|zoo_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "贵州森林野生动物园·空中漂流·玻璃水滑道",
+    "poi_role": "sub_poi",
+    "category_valid": false,
+    "suggested_category": null,
+    "possible_parent_poi": "贵州森林野生动物园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含内部设施，疑似属于主景区内的小项目",
+      "携程未找到"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 424,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 266
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 162
+  }
+}

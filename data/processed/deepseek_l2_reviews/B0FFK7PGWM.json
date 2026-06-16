@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFK7PGWM",
+  "name": "温泉水公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFK7PGWM",
+    "name": "温泉水公园",
+    "district": "南明区",
+    "address": "醉美路与多彩大道交叉口西南140米",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "39",
+    "candidate_reasons": "park_category|hot_spring_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "温泉水公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为公园，属于常见旅游目的地类别"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 303,
+    "total_tokens": 845,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 167
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  }
+}

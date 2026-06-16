@@ -1,0 +1,54 @@
+{
+  "map_poi_id": "B0LGR4D2U0",
+  "name": "甘平体育公园亲子水乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0LGR4D2U0",
+    "name": "甘平体育公园亲子水乐园",
+    "district": "花溪区",
+    "address": "中建四局安装工程有限公司西北门旁",
+    "amap_category": "体育休闲服务;休闲场所;水上活动中心",
+    "candidate_tier": "B",
+    "candidate_score": "49",
+    "candidate_reasons": "water_activity_category|amusement_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "甘平体育公园亲子水乐园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "水上乐园",
+    "possible_parent_poi": "甘平体育公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'亲子水乐园'，暗示独立水上活动场所",
+      "高德分类为'水上活动中心'，符合旅游目的地特征",
+      "地址位于安装公司旁，但名称含公园前缀，可能为公园内子景点",
+      "携程未找到，平台证据不足"
+    ],
+    "confidence": 0.5,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 507,
+    "total_tokens": 1058,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 306
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  }
+}

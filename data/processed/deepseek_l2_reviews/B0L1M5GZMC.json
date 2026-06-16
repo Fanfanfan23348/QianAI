@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0L1M5GZMC",
+  "name": "青岩科举文化博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0L1M5GZMC",
+    "name": "青岩科举文化博物馆",
+    "district": "花溪区",
+    "address": "青马路23号",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "青岩科举文化博物馆",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": "青岩古镇",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含青岩，可能为青岩古镇内景点",
+      "携程未找到但中性",
+      "类别为博物馆，一般可独立"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 620,
+    "total_tokens": 1154,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 452
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  }
+}

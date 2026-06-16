@@ -1,0 +1,62 @@
+city:
+  name: 贵阳市
+  adcode: "520100"
+
+districts:
+  - name: 南明区
+    adcode: "520102"
+  - name: 云岩区
+    adcode: "520103"
+  - name: 花溪区
+    adcode: "520111"
+  - name: 乌当区
+    adcode: "520112"
+  - name: 白云区
+    adcode: "520113"
+  - name: 观山湖区
+    adcode: "520115"
+  - name: 开阳县
+    adcode: "520121"
+  - name: 息烽县
+    adcode: "520122"
+  - name: 修文县
+    adcode: "520123"
+  - name: 清镇市
+    adcode: "520181"
+
+discovery_categories:
+  - id: scenic_area
+    keywords: [景区, 风景区, 旅游区, 度假区]
+  - id: museum
+    keywords: [博物馆, 纪念馆, 美术馆, 科技馆, 文化馆]
+  - id: park
+    keywords: [公园, 湿地公园, 森林公园, 植物园]
+  - id: heritage
+    keywords: [古镇, 古村, 古建筑, 文物古迹, 历史建筑]
+  - id: natural
+    keywords: [山, 湖, 峡谷, 瀑布, 洞穴, 温泉]
+  - id: rural_tourism
+    keywords: [乡村旅游, 农业观光, 民族村寨]
+  - id: cultural_tourism
+    keywords: [文旅街区, 非遗, 夜游, 文化园]
+  - id: family
+    keywords: [动物园, 游乐园, 亲子乐园, 主题乐园]
+
+service_categories:
+  - restaurant
+  - hotel
+  - parking
+  - transit
+  - hospital
+  - public_toilet
+
+collection_rules:
+  page_size: 20
+  max_pages_per_query: 100
+  keep_raw_response: true
+  require_city_boundary_match: true
+  deduplicate_by:
+    - map_poi_id
+    - normalized_name_and_coordinate
+    - normalized_name_and_address
+  initial_verification_level: L0

@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFFVIJ0C",
+  "name": "黔灵山公园动物园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFFVIJ0C",
+    "name": "黔灵山公园动物园",
+    "district": "云岩区",
+    "address": "枣山路187号黔灵山公园内(东侧)",
+    "amap_category": "风景名胜;公园广场;动物园",
+    "candidate_tier": "B",
+    "candidate_score": "64",
+    "candidate_reasons": "zoo_category|zoo_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "黔灵山公园动物园",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "动物园",
+    "possible_parent_poi": "黔灵山公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "位于黔灵山公园内部，是公园内的动物园子景点"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 311,
+    "total_tokens": 856,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 164
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0G0DM5YN2",
+  "name": "万象温泉旅游度假区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0G0DM5YN2",
+    "name": "万象温泉旅游度假区",
+    "district": "乌当区",
+    "address": "贵阳万象温泉度假酒店南门西北60米",
+    "amap_category": "体育休闲服务;度假疗养场所;度假村",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "resort_category|tourism_resort_name|hot_spring_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "万象温泉旅游度假区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "度假村",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为旅游度假区，类别为度假村",
+      "无子景点或附属设施证据"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 263,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 109
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 168
+  }
+}

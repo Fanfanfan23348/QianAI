@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B03530RL93",
+  "name": "猴耳天坑",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530RL93",
+    "name": "猴耳天坑",
+    "district": "开阳县",
+    "address": "城关镇石头村桃子窝",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "A",
+    "candidate_score": "74",
+    "candidate_reasons": "tourist_attraction_category|sinkhole_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "109",
+    "ctrip_average_rating": "4.21",
+    "ctrip_latest_review_at": "2026-06-04T09:00:11+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "猴耳天坑",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "自然景观",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为天坑，属于自然景观类的旅游景点",
+      "携程评论109条，评分4.21，L2候选状态通过"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 252,
+    "total_tokens": 810,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 89
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  }
+}

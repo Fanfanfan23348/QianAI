@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B03530P3K2",
+  "name": "黔灵山公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530P3K2",
+    "name": "黔灵山公园",
+    "district": "云岩区",
+    "address": "枣山路187号",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "B",
+    "candidate_score": "55",
+    "candidate_reasons": "national_scenic_category|park_name|ctrip_mapping_requires_review",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "needs_review",
+    "ctrip_review_count": "1491",
+    "ctrip_average_rating": "4.65",
+    "ctrip_latest_review_at": "2026-06-06T08:00:53+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "黔灵山公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "高德地图分类为国家级景点",
+      "携程有1491条评论，平均评分4.65，评论活跃"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 300,
+    "total_tokens": 856,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 142
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+  }
+}

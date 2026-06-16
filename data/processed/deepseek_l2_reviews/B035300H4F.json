@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B035300H4F",
+  "name": "贵阳药用植物园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035300H4F",
+    "name": "贵阳药用植物园",
+    "district": "南明区",
+    "address": "沙南社区服务中心沙冲南路202号",
+    "amap_category": "风景名胜;公园广场;植物园",
+    "candidate_tier": "B",
+    "candidate_score": "52",
+    "candidate_reasons": "botanical_garden_category|botanical_garden_name|ctrip_mapping_requires_review",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "needs_review",
+    "ctrip_review_count": "1052",
+    "ctrip_average_rating": "4.47",
+    "ctrip_latest_review_at": "2026-06-01T08:42:04+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵阳药用植物园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "植物园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为植物园",
+      "携程有1052条评论，评分4.47",
+      "符合旅游目的地特征"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 242,
+    "total_tokens": 806,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 89
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 180
+  }
+}

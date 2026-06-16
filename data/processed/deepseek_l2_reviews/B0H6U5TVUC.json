@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0H6U5TVUC",
+  "name": "星月湾乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0H6U5TVUC",
+    "name": "星月湾乐园",
+    "district": "花溪区",
+    "address": "小河三江口航天桥",
+    "amap_category": "风景名胜;公园广场;公园|体育休闲服务;体育休闲服务场所;体育休闲服务场所",
+    "candidate_tier": "C",
+    "candidate_score": "29",
+    "candidate_reasons": "park_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "星月湾乐园",
+    "poi_role": "uncertain",
+    "category_valid": false,
+    "suggested_category": null,
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称疑似社区配套或小型乐园，缺乏详细证据确认其为独立旅游目的地",
+      "携程未找到，无法验证游客评价和热度",
+      "高德分类包含公园和体育休闲场所，但仍需人工核实"
+    ],
+    "confidence": 0.2,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 403,
+    "total_tokens": 952,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 226
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  }
+}

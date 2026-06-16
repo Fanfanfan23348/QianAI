@@ -1,0 +1,138 @@
+{
+  "input_rows": 2882,
+  "accepted_l1": 2000,
+  "manual_review": 542,
+  "rejected": 340,
+  "compact_catalog": "C:\\Users\\zhang\\PycharmProjects\\Qian_AI\\data\\processed\\guiyang_poi_catalog_compact.csv",
+  "decision_reasons": {
+    "accept:tourism_category": 1886,
+    "accept:tourism_name": 114,
+    "reject:excluded_category": 154,
+    "reject:excluded_name": 186,
+    "review:ambiguous_category": 451,
+    "review:insufficient_evidence": 91
+  },
+  "districts": {
+    "乌当区": 252,
+    "云岩区": 316,
+    "修文县": 255,
+    "南明区": 375,
+    "开阳县": 203,
+    "息烽县": 168,
+    "清镇市": 243,
+    "白云区": 254,
+    "花溪区": 501,
+    "观山湖区": 315
+  },
+  "raw_page_count": 648,
+  "query_count": 351,
+  "saturated_queries": [
+    {
+      "adcode": "520102",
+      "category": "scenic_area",
+      "keyword": "旅游区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520102",
+      "category": "scenic_area",
+      "keyword": "景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520102",
+      "category": "scenic_area",
+      "keyword": "风景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520103",
+      "category": "scenic_area",
+      "keyword": "旅游区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520103",
+      "category": "scenic_area",
+      "keyword": "景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520103",
+      "category": "scenic_area",
+      "keyword": "风景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520111",
+      "category": "scenic_area",
+      "keyword": "旅游区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520111",
+      "category": "scenic_area",
+      "keyword": "景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520111",
+      "category": "scenic_area",
+      "keyword": "风景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520113",
+      "category": "scenic_area",
+      "keyword": "旅游区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520113",
+      "category": "scenic_area",
+      "keyword": "景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520113",
+      "category": "scenic_area",
+      "keyword": "风景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520115",
+      "category": "scenic_area",
+      "keyword": "旅游区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520115",
+      "category": "scenic_area",
+      "keyword": "景区",
+      "max_page": 10,
+      "last_page_results": 20
+    },
+    {
+      "adcode": "520115",
+      "category": "scenic_area",
+      "keyword": "风景区",
+      "max_page": 10,
+      "last_page_results": 20
+    }
+  ],
+  "incomplete_queries": [],
+  "malformed_files": []
+}

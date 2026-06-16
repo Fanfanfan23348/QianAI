@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B03530P0Z9",
+  "name": "息烽温泉省级森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530P0Z9",
+    "name": "息烽温泉省级森林公园",
+    "district": "息烽县",
+    "address": "龙泉大道与人民路西段交叉口西南440米",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "B",
+    "candidate_score": "50",
+    "candidate_reasons": "tourist_attraction_category|forest_park_name|hot_spring_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "息烽温泉省级森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "森林公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'森林公园'且为省级，符合独立目的地特征",
+      "高德分类为风景名胜相关旅游景点",
+      "候选原因包含tourist_attraction_category、forest_park_name、hot_spring_name、park_name"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 377,
+    "total_tokens": 933,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 195
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+  }
+}

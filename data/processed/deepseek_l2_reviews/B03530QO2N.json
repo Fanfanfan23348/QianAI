@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B03530QO2N",
+  "name": "花溪公园-巴金纪念馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530QO2N",
+    "name": "花溪公园-巴金纪念馆",
+    "district": "花溪区",
+    "address": "花溪大道南段3108号花溪公园",
+    "amap_category": "风景名胜;风景名胜;纪念馆",
+    "candidate_tier": "B",
+    "candidate_score": "46",
+    "candidate_reasons": "memorial_category|memorial_name|park_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "巴金纪念馆",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "纪念馆",
+    "possible_parent_poi": "花溪公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含父结构'花溪公园-'，推测为公园内部设施",
+      "携程未找到记录，中性证据",
+      "类别为纪念馆，属于人文景点，但独立性存疑"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 354,
+    "total_tokens": 905,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 178
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFIBXPKV",
+  "name": "花溪十里河滩旅游度假区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFIBXPKV",
+    "name": "花溪十里河滩旅游度假区",
+    "district": "花溪区",
+    "address": "花溪大道花溪国家城市湿地公园(北区北门)附近",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "35",
+    "candidate_reasons": "park_category|tourism_resort_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "花溪十里河滩旅游度假区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "旅游度假区",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'旅游度假区'，高德类别为公园，携程未找到，建议人工复核"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 753,
+    "total_tokens": 1303,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 598
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  }
+}

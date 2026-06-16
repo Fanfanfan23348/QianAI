@@ -1,0 +1,54 @@
+{
+  "map_poi_id": "B0FFIEQ9WH",
+  "name": "万象温泉中心-温泉水上乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFIEQ9WH",
+    "name": "万象温泉中心-温泉水上乐园",
+    "district": "乌当区",
+    "address": "马东路与新添大道北段交叉口东120米",
+    "amap_category": "体育休闲服务;休闲场所;水上活动中心",
+    "candidate_tier": "C",
+    "candidate_score": "35",
+    "candidate_reasons": "water_activity_category|hot_spring_name|amusement_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "万象温泉中心-温泉水上乐园",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "水上活动中心",
+    "possible_parent_poi": "万象温泉中心",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含父子结构'-'，可能为内部子景点",
+      "地图类别为水上活动中心，具有旅游吸引力",
+      "携程未找到，信息不足",
+      "需人工确认是否为独立目的地"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 422,
+    "total_tokens": 981,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 236
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 175
+  }
+}

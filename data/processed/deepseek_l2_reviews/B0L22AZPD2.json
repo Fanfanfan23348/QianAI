@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0L22AZPD2",
+  "name": "保利·国际温泉",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0L22AZPD2",
+    "name": "保利·国际温泉",
+    "district": "乌当区",
+    "address": "顺海中路88号保利新城内",
+    "amap_category": "体育休闲服务;度假疗养场所;度假村",
+    "candidate_tier": "C",
+    "candidate_score": "36",
+    "candidate_reasons": "resort_category|hot_spring_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "保利·国际温泉",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "温泉",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为温泉度假村，高德类别为度假村，独立目的地",
+      "携程未找到记录但不影响判断"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 304,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 150
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

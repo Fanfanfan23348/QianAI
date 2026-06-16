@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B035301KML",
+  "name": "贵州民族民俗博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035301KML",
+    "name": "贵州民族民俗博物馆",
+    "district": "白云区",
+    "address": "艳山红社区服务中心白云南路483号贵阳欢乐世界",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州民族民俗博物馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为博物馆，属于独立旅游目的地",
+      "高德分类为博物馆，符合旅游景点定义",
+      "携程未找到为中性证据，不否定其独立性"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 343,
+    "total_tokens": 880,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 181
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 153
+  }
+}

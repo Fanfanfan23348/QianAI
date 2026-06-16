@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0H25DL74X",
+  "name": "桔子儿童游乐园(塔峰路店)",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0H25DL74X",
+    "name": "桔子儿童游乐园(塔峰路店)",
+    "district": "清镇市",
+    "address": "庙儿山小区塔峰路493号启航公寓3单元1层",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "C",
+    "candidate_score": "42",
+    "candidate_reasons": "amusement_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "桔子儿童游乐园(塔峰路店)",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别明确指向儿童游乐园，可独立到访",
+      "地址位于小区内，规模较小，携程未找到",
+      "需人工确认实际开放和运营情况"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 517,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 340
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  }
+}

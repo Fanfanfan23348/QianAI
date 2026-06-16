@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFKKJ53Y",
+  "name": "长坡岭国家森林公园-樱花湖",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFKKJ53Y",
+    "name": "长坡岭国家森林公园-樱花湖",
+    "district": "白云区",
+    "address": "长坡岭国家森林公园樱花湖",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "tourist_attraction_category|national_name|forest_park_name|park_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "长坡岭国家森林公园-樱花湖",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "风景名胜;风景名胜相关;旅游景点",
+    "possible_parent_poi": "长坡岭国家森林公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含父子结构（国家森林公园-樱花湖），属于内部景点",
+      "携程未找到，但名称和类别指向旅游景点"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 370,
+    "total_tokens": 926,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 191
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+  }
+}

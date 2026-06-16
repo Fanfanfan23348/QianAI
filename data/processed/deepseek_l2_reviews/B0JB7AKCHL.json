@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0JB7AKCHL",
+  "name": "贵州五彩黔艺民族服饰博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0JB7AKCHL",
+    "name": "贵州五彩黔艺民族服饰博物馆",
+    "district": "观山湖区",
+    "address": "云潭南路609号贵阳职业技术学院学生实训楼A座4层",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州五彩黔艺民族服饰博物馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称为博物馆",
+      "类别为博物馆",
+      "携程未找到但为中性证据"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 310,
+    "total_tokens": 854,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 162
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

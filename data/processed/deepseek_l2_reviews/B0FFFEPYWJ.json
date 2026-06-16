@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFFEPYWJ",
+  "name": "花溪国家城市湿地公园-南区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFFEPYWJ",
+    "name": "花溪国家城市湿地公园-南区",
+    "district": "花溪区",
+    "address": "花溪十里河滩国家城市湿地公园内(南侧)",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "35",
+    "candidate_reasons": "park_category|national_name|wetland_park_name|park_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "花溪国家城市湿地公园-南区",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": "花溪国家城市湿地公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称带父子结构-南区，属于公园的一部分",
+      "地址明确标注在湿地公园内"
+    ],
+    "confidence": 0.5,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 366,
+    "total_tokens": 923,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 208
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  }
+}

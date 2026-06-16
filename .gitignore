@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+secrets/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Frontend
+node_modules/
+./node_modules/
+frontend/dist/
+
+# Runtime data
+data/raw/
+data/runtime/
+logs/
+
+# Local editor/project state
+.idea/
+
+# Generated verification artifacts
+docs/competition/rendered*/
+*_temp.bmp

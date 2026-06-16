@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0HKUCWJCC",
+  "name": "南山驿站温泉度假区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0HKUCWJCC",
+    "name": "南山驿站温泉度假区",
+    "district": "息烽县",
+    "address": "永靖镇黎安村南山驿站",
+    "amap_category": "体育休闲服务;度假疗养场所;度假村|风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "36",
+    "candidate_reasons": "resort_category|hot_spring_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "南山驿站温泉度假区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "度假村",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含温泉度假区，高德类别为度假村/旅游景点，具备独立目的地特征"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 295,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  }
+}

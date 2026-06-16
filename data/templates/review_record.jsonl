@@ -1,0 +1,1 @@
+{"review_id_hash":"sha256:example","source":"ctrip","source_poi_id":"example","map_poi_id":"B000A00000","poi_name":"示例景点","published_at":"2026-01-01T00:00:00+08:00","collected_at":"2026-06-13T00:00:00+08:00","rating":4.5,"text":"示例评论正文","source_url":"https://example.invalid/review","like_count":null,"reply_count":null,"content_type":"review","is_anonymized":true}

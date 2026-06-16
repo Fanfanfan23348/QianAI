@@ -1,0 +1,47 @@
+sources:
+  ctrip:
+    enabled: true
+    cookie_file: secrets/ctrip_cookies.json
+    raw_output_dir: data/raw/reviews/ctrip
+  xiaohongshu:
+    enabled: true
+    cookie_file: secrets/xiaohongshu_cookies.json
+    raw_output_dir: data/raw/reviews/xiaohongshu
+
+collection:
+  max_items_per_poi_per_source: 200
+  request_delay_seconds: 2.0
+  stop_on_login_required: true
+  stop_on_captcha: true
+  keep_user_identifiers: false
+  keep_raw_html: false
+
+l2_rules:
+  minimum_valid_reviews: 10
+  minimum_poi_match_confidence: 0.85
+  maximum_ad_ratio: 0.30
+  recent_review_months: 12
+  require_recent_review: true
+
+attribute_topics:
+  - photography
+  - family
+  - elderly
+  - walking_intensity
+  - stairs_slope
+  - crowd
+  - parking
+  - rain_suitability
+  - commercialization
+  - rest_facilities
+  - toilet
+  - food
+  - service
+  - value_for_money
+
+privacy:
+  hash_source_review_id: true
+  store_author_name: false
+  store_author_id: false
+  store_avatar: false
+  maximum_evidence_excerpt_chars: 120

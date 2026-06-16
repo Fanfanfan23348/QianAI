@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0353035B8",
+  "name": "桃源河景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0353035B8",
+    "name": "桃源河景区",
+    "district": "修文县",
+    "address": "六屯镇",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "A",
+    "candidate_score": "115",
+    "candidate_reasons": "national_scenic_category|scenic_area_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "116",
+    "ctrip_average_rating": "4.34",
+    "ctrip_latest_review_at": "2026-01-03T17:23:28+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "桃源河景区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "景点",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为景区",
+      "高德类别为国家级景点",
+      "携程有116条评论，评分4.34"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 336,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 179
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 552
+  }
+}

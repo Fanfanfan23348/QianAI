@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0K0275E50",
+  "name": "携程主题乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0K0275E50",
+    "name": "携程主题乐园",
+    "district": "南明区",
+    "address": "花果园街花果园中央商务区6号楼B1层",
+    "amap_category": "体育休闲服务;休闲场所;游乐场",
+    "candidate_tier": "C",
+    "candidate_score": "42",
+    "candidate_reasons": "amusement_category|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "携程主题乐园",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "游乐场",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含“主题乐园”，类别为游乐场，但地址位于商务区B1层，疑似商场内小型乐园，携程未找到，需人工核实是否为独立目的地"
+    ],
+    "confidence": 0.4,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 656,
+    "total_tokens": 1200,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 491
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

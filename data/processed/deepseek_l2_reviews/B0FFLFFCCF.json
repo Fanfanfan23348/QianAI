@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFLFFCCF",
+  "name": "开阳服务区香火岩亿隆自然博物馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFLFFCCF",
+    "name": "开阳服务区香火岩亿隆自然博物馆",
+    "district": "开阳县",
+    "address": "中国石化遵贵扩容工程开阳加油贰站东北侧210米",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "开阳服务区香火岩亿隆自然博物馆",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": "开阳服务区",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含'服务区'，疑似服务区附属设施",
+      "携程未找到，但类别为博物馆"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 324,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 161
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  }
+}

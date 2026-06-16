@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B035300ESE",
+  "name": "青岩古镇",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035300ESE",
+    "name": "青岩古镇",
+    "district": "花溪区",
+    "address": "青岩镇",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "A",
+    "candidate_score": "113",
+    "candidate_reasons": "national_scenic_category|ancient_town_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "30",
+    "ctrip_average_rating": "4.47",
+    "ctrip_latest_review_at": "2026-06-06T13:50:16+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "青岩古镇",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": null,
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "古镇名称，高德分类为国家级景点",
+      "携程评论数30，评分4.47，通过审核"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 273,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 124
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0G3FRNHK8",
+  "name": "云顶花海",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0G3FRNHK8",
+    "name": "云顶花海",
+    "district": "花溪区",
+    "address": "高坡乡贵阳云顶滑雪场",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "A",
+    "candidate_score": "68",
+    "candidate_reasons": "tourist_attraction_category|flower_field_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "33",
+    "ctrip_average_rating": "4.52",
+    "ctrip_latest_review_at": "2025-10-07T12:49:56+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "云顶花海",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "自然景观",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "携程33条评论评分4.52",
+      "名称表明为花海景点"
+    ],
+    "confidence": 0.75,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 663,
+    "total_tokens": 1225,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 513
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 178
+  }
+}

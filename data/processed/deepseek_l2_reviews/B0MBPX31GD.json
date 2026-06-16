@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0MBPX31GD",
+  "name": "小桥河湿地公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0MBPX31GD",
+    "name": "小桥河湿地公园",
+    "district": "修文县",
+    "address": "翠屏东路与河滨路交叉口东南120米",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "C",
+    "candidate_score": "38",
+    "candidate_reasons": "scenic_category|wetland_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "小桥河湿地公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "湿地公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别明确为湿地公园，属于独立旅游目的地。",
+      "携程未找到为中性证据，不影响判断。"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 386,
+    "total_tokens": 933,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 231
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 163
+  }
+}

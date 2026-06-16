@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFGX9T6Z",
+  "name": "贵州民族艺术馆",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFGX9T6Z",
+    "name": "贵州民族艺术馆",
+    "district": "南明区",
+    "address": "新华路街道箭道街23号贵州民族文化宫4楼",
+    "amap_category": "科教文化服务;美术馆;美术馆",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "art_museum_category|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州民族艺术馆",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "美术馆",
+    "possible_parent_poi": "贵州民族文化宫",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为艺术馆，类别为美术馆，具备旅游吸引力",
+      "地址位于贵州民族文化宫4楼，可能属于文化宫内部展馆，需确认是否独立运营"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 402,
+    "total_tokens": 943,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 231
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  }
+}

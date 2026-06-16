@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0JUGM360X",
+  "name": "贵州省博物馆旧址",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0JUGM360X",
+    "name": "贵州省博物馆旧址",
+    "district": "云岩区",
+    "address": "北京路168号",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "scenic_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵州省博物馆旧址",
+    "poi_role": "standalone",
+    "category_valid": false,
+    "suggested_category": "博物馆",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "博物馆旧址，具有历史价值，名称明确可作为独立景点"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 399,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 261
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  }
+}

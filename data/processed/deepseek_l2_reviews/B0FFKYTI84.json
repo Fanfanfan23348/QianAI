@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0FFKYTI84",
+  "name": "二层岩森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFKYTI84",
+    "name": "二层岩森林公园",
+    "district": "南明区",
+    "address": "遵义中路贝地领航东南侧约130米",
+    "amap_category": "风景名胜;公园广场;植物园|风景名胜;公园广场;公园|风景名胜;公园广场;动物园",
+    "candidate_tier": "C",
+    "candidate_score": "43",
+    "candidate_reasons": "park_category|forest_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "二层岩森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "森林公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和分类指示为独立森林公园",
+      "携程未找到，但高德分类明确",
+      "候选证据提示需人工审核"
+    ],
+    "confidence": 0.65,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 374,
+    "total_tokens": 932,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 215
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0FFI7Q924",
+  "name": "观山湖生态温泉水上乐园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFI7Q924",
+    "name": "观山湖生态温泉水上乐园",
+    "district": "观山湖区",
+    "address": "金阳西南商贸城6号楼过六砂桥800米",
+    "amap_category": "体育休闲服务;休闲场所;水上活动中心",
+    "candidate_tier": "B",
+    "candidate_score": "53",
+    "candidate_reasons": "water_activity_category|hot_spring_name|amusement_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "观山湖生态温泉水上乐园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "水上活动中心",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为水上乐园，属于独立旅游目的地",
+      "类别为水上活动中心，符合游乐场所特征",
+      "未发现属于更大景区或服务设施的证据"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 403,
+    "total_tokens": 958,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 231
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  }
+}

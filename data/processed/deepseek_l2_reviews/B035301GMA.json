@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B035301GMA",
+  "name": "贵阳阿栗杨梅园风景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035301GMA",
+    "name": "贵阳阿栗杨梅园风景区",
+    "district": "乌当区",
+    "address": "东风镇情人谷",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "B",
+    "candidate_score": "52",
+    "candidate_reasons": "scenic_category|scenic_area_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "贵阳阿栗杨梅园风景区",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含'风景区'，地图分类为风景名胜，表明是独立旅游目的地"
+    ],
+    "confidence": 0.8,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 503,
+    "total_tokens": 1039,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 355
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  }
+}

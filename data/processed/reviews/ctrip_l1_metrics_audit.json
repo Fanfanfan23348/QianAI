@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-06-14T00:58:56+00:00",
+  "recent_cutoff": "2025-06-14T00:58:56+00:00",
+  "l1_count": 2000,
+  "mapping_count": 2000,
+  "review_file_count": 43,
+  "review_record_count": 32723,
+  "invalid_json_count": 0,
+  "unique_source_poi_count": 20,
+  "source_poi_collision_group_count": 2,
+  "duplicate_sight_mapping_group_count": 4,
+  "status_counts": {
+    "insufficient_evidence": 1,
+    "l2_candidate": 14,
+    "needs_review": 39,
+    "pending_collection": 7,
+    "platform_not_found": 1939
+  },
+  "rules": {
+    "minimum_reviews": 10,
+    "minimum_confidence": 0.85,
+    "recent_months": 12,
+    "require_recent": true
+  }
+}

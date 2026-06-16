@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B03530OWFX",
+  "name": "花果园湿地公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B03530OWFX",
+    "name": "花果园湿地公园",
+    "district": "南明区",
+    "address": "花果园大街1号(花果园地铁站出入口步行370米)",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "41",
+    "candidate_reasons": "park_category|wetland_park_name|park_name|ctrip_mapping_requires_review",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "needs_review",
+    "ctrip_review_count": "1052",
+    "ctrip_average_rating": "4.47",
+    "ctrip_latest_review_at": "2026-06-01T08:42:04+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "花果园湿地公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为湿地公园，属于公园类旅游目的地",
+      "携程评论数1052条，评分4.47，有活跃评价",
+      "位于南明区，是明显的旅游景点"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 578,
+    "total_tokens": 1145,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 405
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+  }
+}

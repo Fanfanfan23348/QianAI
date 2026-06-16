@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFHJ9Y2M",
+  "name": "泉湖公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFHJ9Y2M",
+    "name": "泉湖公园",
+    "district": "白云区",
+    "address": "云峰大道142号",
+    "amap_category": "风景名胜;风景名胜;国家级景点",
+    "candidate_tier": "B",
+    "candidate_score": "55",
+    "candidate_reasons": "national_scenic_category|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "泉湖公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为公园",
+      "地图类别为国家级景点"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 211,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 74
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  }
+}

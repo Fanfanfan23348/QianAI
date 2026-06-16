@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFGYYIAT",
+  "name": "登高云山森林公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFGYYIAT",
+    "name": "登高云山森林公园",
+    "district": "云岩区",
+    "address": "中环路东段(保利温泉四期南侧约200米)",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "43",
+    "candidate_reasons": "park_category|forest_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "登高云山森林公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称明确为森林公园，适合作为独立目的地",
+      "高德分类为风景名胜/公园，符合旅游目的地特征"
+    ],
+    "confidence": 0.85,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 340,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 188
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  }
+}

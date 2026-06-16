@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFFTFIAC",
+  "name": "天河潭风景区-银河宫",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFFTFIAC",
+    "name": "天河潭风景区-银河宫",
+    "district": "花溪区",
+    "address": "石板镇C390天上人间",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "30",
+    "candidate_reasons": "tourist_attraction_category|scenic_area_name|parent_child_name_pattern|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "天河潭风景区-银河宫",
+    "poi_role": "sub_poi",
+    "category_valid": true,
+    "suggested_category": null,
+    "possible_parent_poi": "天河潭风景区",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含父子结构，疑似景区内部景点",
+      "携程未找到记录，但名称表明为子POI"
+    ],
+    "confidence": 0.6,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 349,
+    "total_tokens": 896,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 192
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 163
+  }
+}

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黔游智伴 · 贵州</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/enhancements.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand-mark"><img src="/assets/qian-logo-256.webp" alt="黔游智伴品牌角色"></div>
+        <div>
+          <p class="eyebrow">QIANTOUR AI · GUIZHOU</p>
+          <h1>先懂你，再规划贵州。</h1>
+        </div>
+      </div>
+      <div class="progress"><i id="progress-bar"></i></div>
+      <div class="progress-labels"><span id="progress-label">发现旅行人格</span><b id="progress-count">1 / 3</b></div>
+    </header>
+
+    <section id="wizard" class="wizard">
+      <form id="plan-form">
+        <section class="panel wizard-step" data-step="0">
+          <div class="section-head"><div><span class="step">01</span><h2>测出你的旅行人格</h2></div><span class="soft-badge"><b id="question-index">1</b>/25</span></div>
+          <div class="persona-intro-card">
+            <div><small>QIANBTI · TRAVEL DNA</small><h3>先看看你是哪种旅行玩家</h3></div>
+          </div>
+          <div class="quiz-progress">
+            <span id="quiz-progress-text">已完成 0 / 25</span>
+            <i><b id="quiz-progress-bar"></b></i>
+          </div>
+          <div id="question-card" class="question-card"></div>
+          <div class="wizard-actions"><button class="ghost-btn back-question" type="button">← 上一题</button><button class="primary-btn question-next" type="button"><span>下一题</span><b>→</b></button></div>
+          <button id="skip-persona" class="text-action" type="button">暂不测试，直接规划路线</button>
+        </section>
+
+        <section class="panel wizard-step hidden result-step" data-step="1">
+          <div class="section-head"><div><span class="step">02</span><h2>你的旅行推荐</h2></div></div>
+          <div id="personality-result" class="personality-result">
+            <div class="persona-visual">
+              <span id="persona-match">画像匹配 88%</span>
+              <img id="persona-image" src="/assets/personas/snap.webp" alt="SNAP 甲秀楼机位雷达">
+            </div>
+            <div class="persona-text">
+              <small>你的黔BTI</small><strong id="persona-result">SNAP</strong>
+              <h3 id="persona-name">甲秀楼机位雷达</h3>
+              <blockquote id="persona-tagline">“路线可以绕一点，好机位不能错过。”</blockquote>
+              <div class="persona-interpretation">
+                <b>该人格的简单解读</b>
+                <p id="persona-copy">你擅长发现城市里最值得记录的画面，也愿意为好光线多走几步。</p>
+              </div>
+              <p id="persona-secondary" class="persona-secondary"></p>
+              <div id="persona-tags" class="persona-tags"></div>
+              <button id="download-persona" class="persona-download" type="button">保存人格卡</button>
+            </div>
+          </div>
+          <div id="profile-title" class="profile-title"><small>TRAVEL PREFERENCE</small><h3>你的旅行规划偏好</h3></div>
+          <div id="profile-bars" class="profile-bars"></div>
+          <div class="persona-route-preview">
+            <small>GUIZHOU MATCH</small>
+            <h3>适合你的贵阳玩法</h3>
+            <div id="persona-recommendations"></div>
+          </div>
+          <div class="wizard-actions"><button class="ghost-btn result-back" type="button">← 重新测试</button><button id="continue-to-plan" class="primary-btn" type="button"><span>把推荐变成具体路线</span><b>→</b></button></div>
+        </section>
+
+        <section class="panel wizard-step hidden plan-step" data-step="2">
+          <div class="section-head"><div><span class="step">03</span><h2>把推荐变成行程</h2></div></div>
+          <div class="plan-section-label"><span>WHEN & WHO</span><h3>什么时候来，和谁一起？</h3></div>
+          <div class="field-grid">
+            <label><span>出发日期</span><input name="start_date" type="date" required></label>
+            <label><span>结束日期</span><input name="end_date" type="date" required></label>
+            <label id="people-field"><span>出行人数</span><input id="people-input" name="people" type="number" min="1" max="30" value="2"></label>
+            <label><span>旅行节奏</span><select name="pace"><option value="relaxed">轻松：每天 2-3 站</option><option value="balanced" selected>平衡：每天 3-4 站</option><option value="packed">紧凑：尽量多看</option></select></label>
+            <label><span>出生日期（选填）</span><input name="birth_date" type="date"></label>
+          </div>
+          <div class="companion-field">
+            <button id="open-group-picker" class="selection-trigger" type="button">
+              <span><small>和谁一起出发？</small><b id="group-choice-label">情侣</b></span><em>选择 ›</em>
+            </button>
+            <input id="group-choice-value" type="hidden" name="group_choice" value="情侣">
+            <input id="group-other" name="group_other" class="group-other hidden">
+          </div>
+          <div class="field-grid extra-grid">
+            <label><span>每天最早出发</span><select name="day_start"><option>08:00</option><option selected>09:00</option><option>10:00</option><option>11:00</option></select></label>
+            <label><span>希望结束时间</span><select name="day_end"><option>18:00</option><option selected>19:00</option><option>20:00</option><option>21:00</option></select></label>
+          </div>
+          <div class="wide-field lodging-section"><div class="lodging-title"><span class="label-title">每天住在哪里</span><button id="copy-lodging" type="button">沿用第一天</button></div><div id="lodging-days" class="lodging-days"></div></div>
+          <div class="plan-section-label"><span>WHAT YOU WANT</span><h3>这趟旅行想获得什么？</h3></div>
+          <fieldset>
+            <div class="purpose-list">
+              <label><input type="checkbox" name="interest" value="culture" checked><span><b>看懂贵阳</b><small>历史建筑、博物馆与城市故事</small></span></label>
+              <label><input type="checkbox" name="interest" value="nature" checked><span><b>去山水里透气</b><small>瀑布、峡谷、森林与湿地</small></span></label>
+              <label><input type="checkbox" name="interest" value="photography"><span><b>带回好照片</b><small>地标、夜景和自然机位</small></span></label>
+              <label><input type="checkbox" name="interest" value="family"><span><b>陪家人好好玩</b><small>亲子互动、长辈友好与轻松体验</small></span></label>
+              <label><input type="checkbox" name="interest" value="relax"><span><b>真正休息一下</b><small>慢逛、温泉、街区与松弛感</small></span></label>
+              <label><input type="checkbox" name="interest" value="adventure"><span><b>来点不一样的</b><small>徒步、峡谷、天坑与户外挑战</small></span></label>
+            </div>
+          </fieldset>
+          <label class="wide-field"><span>用自己的话描述这次旅行</span><textarea name="purpose_text" rows="3" placeholder="例如：第一次来贵阳，想带父母轻松看看历史建筑，也想找适合拍照和吃本地小吃的地方。"></textarea></label>
+          <fieldset>
+            <legend>做取舍时，更看重什么？</legend>
+            <div class="priority-lines">
+              <label><input type="radio" name="priority" value="efficient" checked><span><b>少折返</b><small>路线紧凑，尽量把时间用在游玩上</small></span></label>
+              <label><input type="radio" name="priority" value="classic"><span><b>先看经典</b><small>第一次来，不想漏掉城市名片</small></span></label>
+              <label><input type="radio" name="priority" value="hidden"><span><b>避开人群</b><small>愿意为小众和安静多走一点</small></span></label>
+              <label><input type="radio" name="priority" value="comfort"><span><b>舒服省力</b><small>控制步行、爬坡与赶路压力</small></span></label>
+              <label><input type="radio" name="priority" value="atmosphere"><span><b>氛围优先</b><small>好看、好拍、有城市感最重要</small></span></label>
+            </div>
+          </fieldset>
+          <div class="wide-field must-field">
+            <div class="destination-section-title"><div><span class="label-title">这次一定要去的景点</span><small>可选 4 个，也可以交给系统推荐</small></div><b id="destination-count">加载中</b></div>
+            <input id="poi-list-search" type="search" placeholder="搜索 222 个 L2 目的地">
+            <div class="destination-filter"><button class="active" data-filter="all" type="button">全部</button><button data-filter="culture" type="button">人文</button><button data-filter="nature" type="button">自然</button><button data-filter="photography" type="button">拍照</button><button data-filter="family" type="button">亲子</button></div>
+            <div id="must-selected" class="selected-pois"><small>暂未指定</small></div>
+            <div id="poi-list" class="destination-list inline-destination-list"></div>
+          </div>
+          <div class="wizard-actions"><button class="ghost-btn prev-btn" type="button">← 返回推荐</button><button class="primary-btn" type="submit"><span>生成我的贵阳路线</span><b>→</b></button></div>
+        </section>
+      </form>
+    </section>
+
+    <section id="loading" class="loading hidden"><div class="spinner"></div><p>正在生成你的贵阳路线…</p><small>马上就好</small></section>
+
+    <section id="result" class="result hidden">
+      <div class="result-top">
+        <div><p class="eyebrow">YOUR GUIYANG JOURNEY</p><h2 id="result-title">贵阳 2 日路线</h2><p id="result-summary"></p></div>
+        <button id="replan" class="icon-btn" aria-label="重新规划">↻</button>
+      </div>
+      <div id="trip-facts" class="trip-facts"></div>
+      <div id="weather-summary" class="weather-summary"></div>
+      <div id="day-tabs" class="day-tabs"></div>
+      <div class="map-stage">
+        <div id="map" class="map"><div class="map-fallback">地图加载中…</div></div>
+        <div id="map-status" class="map-status hidden"></div>
+        <div id="map-stop-strip" class="map-stop-strip"></div>
+        <aside id="poi-popup" class="poi-popup hidden"></aside>
+      </div>
+      <div id="route-overview" class="route-overview"></div>
+      <div id="itinerary"></div>
+    </section>
+    <div id="start-picker" class="picker-modal hidden">
+      <div class="picker-panel">
+        <div class="picker-head"><div><small>选择位置</small><h3>选择当天住宿位置</h3></div><button id="close-picker" type="button">×</button></div>
+        <div id="start-map" class="start-map"></div>
+        <p id="picker-address">点击地图选择位置</p>
+        <button id="confirm-start" class="primary-btn" type="button"><span>确认这个住宿位置</span><b>→</b></button>
+      </div>
+    </div>
+    <div id="group-picker" class="picker-modal group-picker hidden">
+      <div class="picker-panel">
+        <div class="picker-head"><div><small>同行关系</small><h3>和谁一起出发？</h3></div><button id="close-group-picker" type="button">×</button></div>
+        <div class="group-options">
+          <button type="button" data-group="一个人">一个人</button>
+          <button class="active" type="button" data-group="情侣">情侣</button>
+          <button type="button" data-group="朋友">朋友</button>
+          <button type="button" data-group="亲子">带孩子</button>
+          <button type="button" data-group="父母长辈">父母长辈</button>
+          <button type="button" data-group="other">其他</button>
+        </div>
+        <input id="group-picker-other" class="group-other hidden" placeholder="请输入同行关系">
+        <button id="confirm-group" class="primary-btn" type="button"><span>确认</span><b>→</b></button>
+      </div>
+    </div>
+  </main>
+  <script src="/config.js"></script>
+  <script src="/qianbti.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

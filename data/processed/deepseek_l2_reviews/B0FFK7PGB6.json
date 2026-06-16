@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0FFK7PGB6",
+  "name": "彩云生态休闲运动植物园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFK7PGB6",
+    "name": "彩云生态休闲运动植物园",
+    "district": "开阳县",
+    "address": "G69(银百高速)毛云乡中心学校旁边",
+    "amap_category": "风景名胜;公园广场;植物园",
+    "candidate_tier": "B",
+    "candidate_score": "52",
+    "candidate_reasons": "botanical_garden_category|botanical_garden_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "彩云生态休闲运动植物园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "植物园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含植物园，属于旅游目的地类别"
+    ],
+    "confidence": 0.7,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 367,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 227
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  }
+}

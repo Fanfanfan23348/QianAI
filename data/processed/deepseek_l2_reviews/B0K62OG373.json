@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0K62OG373",
+  "name": "黔灵幻境·山海经景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0K62OG373",
+    "name": "黔灵幻境·山海经景区",
+    "district": "云岩区",
+    "address": "枣山路145号(黔灵山公园南大门旁)",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "C",
+    "candidate_score": "32",
+    "candidate_reasons": "scenic_category|scenic_area_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "黔灵幻境·山海经景区",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": "黔灵山公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称包含景区且类别为风景名胜，但地址在黔灵山公园旁，缺乏独立运营证据",
+      "携程未找到，无法确认是否为独立目的地",
+      "疑似为商业包装或公园内部项目"
+    ],
+    "confidence": 0.3,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 373,
+    "total_tokens": 919,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 187
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 162
+  }
+}

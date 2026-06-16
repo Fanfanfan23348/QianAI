@@ -1,0 +1,32 @@
+{
+  "expires_at": "2026-06-14T18:09:14.063153+00:00",
+  "result": {
+    "available": true,
+    "fresh": false,
+    "window_days": 10,
+    "review_count": 0,
+    "latest_review_at": "2026-06-04",
+    "summary": "携程历史样本 958 条，平均 4.6 分。",
+    "topics": [
+      {
+        "name": "景色与拍照",
+        "count": 381
+      },
+      {
+        "name": "文化与历史",
+        "count": 193
+      },
+      {
+        "name": "门票与性价比",
+        "count": 124
+      }
+    ],
+    "advice": "预留拍照时间并关注光线",
+    "platforms": {
+      "ctrip": "no_recent_content",
+      "xiaohongshu": "adapter_not_connected"
+    },
+    "source_type": "historical_reviews",
+    "source_label": "历史游客样本"
+  }
+}

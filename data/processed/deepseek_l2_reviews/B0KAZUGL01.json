@@ -1,0 +1,53 @@
+{
+  "map_poi_id": "B0KAZUGL01",
+  "name": "山海经上古神兽景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0KAZUGL01",
+    "name": "山海经上古神兽景区",
+    "district": "云岩区",
+    "address": "枣山路187号黔灵山公园南大门旁",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "C",
+    "candidate_score": "32",
+    "candidate_reasons": "scenic_category|scenic_area_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "山海经上古神兽景区",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "风景名胜",
+    "possible_parent_poi": "黔灵山公园",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称疑似商业包装或小型景区",
+      "位于黔灵山公园旁，可能为附属景点",
+      "携程平台未找到，缺乏验证"
+    ],
+    "confidence": 0.3,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 399,
+    "total_tokens": 943,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 235
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B0FFF2OHE1",
+  "name": "梯青塔湿地公园",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0FFF2OHE1",
+    "name": "梯青塔湿地公园",
+    "district": "清镇市",
+    "address": "延河路(锦绣蓝湾西北)",
+    "amap_category": "风景名胜;公园广场;公园",
+    "candidate_tier": "C",
+    "candidate_score": "41",
+    "candidate_reasons": "park_category|wetland_park_name|park_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "梯青塔湿地公园",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "公园",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称为明确公园名称",
+      "高德分类为公园广场"
+    ],
+    "confidence": 0.9,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 272,
+    "total_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 131
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  }
+}

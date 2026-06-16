@@ -1,0 +1,52 @@
+{
+  "map_poi_id": "B035301NFU",
+  "name": "甲秀楼",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B035301NFU",
+    "name": "甲秀楼",
+    "district": "南明区",
+    "address": "翠微巷8号",
+    "amap_category": "风景名胜;风景名胜;风景名胜",
+    "candidate_tier": "A",
+    "candidate_score": "67",
+    "candidate_reasons": "scenic_category|tower_name|ctrip_evidence_passed",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "l2_candidate",
+    "ctrip_review_count": "958",
+    "ctrip_average_rating": "4.61",
+    "ctrip_latest_review_at": "2026-06-04T08:59:25+00:00"
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "甲秀楼",
+    "poi_role": "standalone",
+    "category_valid": true,
+    "suggested_category": "历史建筑",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "携程评论数958，评分4.61，为L2候选",
+      "名称明确，为知名景点"
+    ],
+    "confidence": 0.95,
+    "requires_human_review": false
+  },
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 233,
+    "total_tokens": 784,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  }
+}

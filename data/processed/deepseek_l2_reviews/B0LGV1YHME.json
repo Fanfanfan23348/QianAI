@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0LGV1YHME",
+  "name": "贵阳小吃博物馆(贵阳国贸新印1950店)",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0LGV1YHME",
+    "name": "贵阳小吃博物馆(贵阳国贸新印1950店)",
+    "district": "云岩区",
+    "address": "友谊路230号贵阳国贸新印1950",
+    "amap_category": "科教文化服务;博物馆;博物馆",
+    "candidate_tier": "B",
+    "candidate_score": "56",
+    "candidate_reasons": "museum_category|museum_name|ctrip_not_found_neutral",
+    "rule_requires_human_review": "false",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": false,
+    "canonical_name": "贵阳小吃博物馆(贵阳国贸新印1950店)",
+    "poi_role": "uncertain",
+    "category_valid": false,
+    "suggested_category": "餐厅",
+    "possible_parent_poi": "贵阳国贸新印1950",
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称含博物馆但实际为餐饮场所，需确认是否为独立旅游目的地"
+    ],
+    "confidence": 0.2,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 384,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 227
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 163
+  }
+}

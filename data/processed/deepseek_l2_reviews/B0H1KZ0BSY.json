@@ -1,0 +1,51 @@
+{
+  "map_poi_id": "B0H1KZ0BSY",
+  "name": "中寨双龙潭风景区",
+  "model": "deepseek-v4-flash",
+  "system_prompt_version": "l2-batch-v1",
+  "evidence": {
+    "map_poi_id": "B0H1KZ0BSY",
+    "name": "中寨双龙潭风景区",
+    "district": "息烽县",
+    "address": "",
+    "amap_category": "风景名胜;风景名胜相关;旅游景点",
+    "candidate_tier": "C",
+    "candidate_score": "43",
+    "candidate_reasons": "tourist_attraction_category|scenic_area_name|missing_address|ctrip_not_found_neutral",
+    "rule_requires_human_review": "true",
+    "ctrip_evidence_status": "platform_not_found",
+    "ctrip_review_count": "0",
+    "ctrip_average_rating": "",
+    "ctrip_latest_review_at": ""
+  },
+  "review": {
+    "is_tourist_poi": true,
+    "canonical_name": "中寨双龙潭风景区",
+    "poi_role": "uncertain",
+    "category_valid": true,
+    "suggested_category": "风景区",
+    "possible_parent_poi": null,
+    "opening_hours": null,
+    "ticket_info": null,
+    "reservation_required": null,
+    "recommended_minutes": null,
+    "review_reasons": [
+      "名称和类别表明为旅游景点，但缺乏地址和携程信息，无法确认独立性和详细状态"
+    ],
+    "confidence": 0.0,
+    "requires_human_review": true
+  },
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 393,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 242
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  }
+}
